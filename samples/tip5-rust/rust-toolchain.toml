@@ -21,4 +21,4 @@
 # This file is a part of tip5xx library
 
 [toolchain]
-channel = "1.85"
+channel = "stable"

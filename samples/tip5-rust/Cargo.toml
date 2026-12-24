@@ -24,7 +24,7 @@
 name = "tip5"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.85"
+rust-version = "1.89"
 
 [dependencies]
 twenty-first = { git = "https://github.com/Neptune-Crypto/twenty-first.git" }
