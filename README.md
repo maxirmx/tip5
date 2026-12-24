@@ -13,7 +13,7 @@ Tip5 hash (https://eprint.iacr.org/2023/107) implementation in C++
 - For testing: Internet connection (to fetch Google Test and CLI11)
 
 ### Rust Sample
-- Rust 1.85 or higher
+- Rust 1.89 or higher
 - Internet connection (to fetch dependencies)
 
 ## Building
